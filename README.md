@@ -41,7 +41,8 @@ I'm **Guadalupe Castañeda Alcántara**, a Software Engineering student at **UAE
         <li>Class packages and bookings</li>
         <li>Attendance balance and manual payments</li>
       </ul>
-      <p><code>Laravel</code> · 🔒 <em>Private client project</em></p>
+        <p><code>Laravel</code> · 🔒 <em>Private client project</em></p>
+      <p><a href="https://gerofit.com.mx"><strong>Visit website →</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🎬 FLICKA</h3>
